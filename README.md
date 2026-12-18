@@ -1,6 +1,6 @@
 <!-- Header -->
 <h1 align="left">👋 Bonjour, je suis Samy Bouhassoune</h1>
-<p><b>Junior Data Analyst → Analytics Engineer</b></p>
+<p><b>Junior Data Engineer</b></p>
 
 ---
 
