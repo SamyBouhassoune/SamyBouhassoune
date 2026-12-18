@@ -1,5 +1,5 @@
 <!-- Header -->
-<h1 align="left">👋 Bonjour, je suis Samy Bouhassoune</h1>
+<h1 align="left">👋 Bonjour, je m'appelle Samy Bouhassoune</h1>
 <p><b>Data Engineer</b></p>
 
 ---
